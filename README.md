@@ -32,6 +32,9 @@ script.js    Lógica do jogo: cena, itens, inventário, XP, timer e fim de jogo
 - CSS3 (animações e gradientes, sem imagens externas)
 - JavaScript (ES6, manipulação do DOM puro)
 
----
+## Deploy da atividade
 
+- **Escape Misterioso: ** https://senai-projeto-vanilla-mu.vercel.app/
+
+---
 Repositório de atividade da matéria de Front-End — Vanilla JS.
