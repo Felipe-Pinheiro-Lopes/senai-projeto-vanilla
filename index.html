@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escape Misterioso - Point &amp; Click</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hud">
+    <div class="hud-left">
+      <span class="badge">Nível <strong id="level">1</strong></span>
+      <div class="xpbar">
+        <div class="xpfill" id="xpfill"></div>
+        <span class="xptext" id="xptext">0 / 100 XP</span>
+      </div>
+    </div>
+    <div class="hud-center">
+      <h1>🔍 Escape Misterioso</h1>
+    </div>
+    <div class="hud-right">
+      <span class="badge">⭐ <strong id="score">0</strong></span>
+      <span class="badge">⏱️ <strong id="timer">00:00</strong></span>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <!-- A cena é montada via JS -->
+    <div class="scene" id="scene"></div>
+
+    <div class="hint" id="hint">Clique nos objetos da sala para explorar e encontrar itens.</div>
+
+    <aside class="inventory" id="inventory">
+      <h2>Mochila</h2>
+      <div class="slots" id="slots">
+        <div class="slot empty">?</div>
+        <div class="slot empty">?</div>
+        <div class="slot empty">?</div>
+        <div class="slot empty">?</div>
+      </div>
+    </aside>
+
+    <div class="toasts" id="toasts"></div>
+  </main>
+
+  <footer class="controls">
+    <button id="btnReset" class="btn">↺ Reiniciar</button>
+    <button id="btnHint" class="btn">💡 Dica</button>
+  </footer>
+
+  <div class="overlay" id="overlay">
+    <div class="overlay-card">
+      <p class="overlay-emoji" id="overlayEmoji">🏆</p>
+      <h2 id="overlayTitle">Você escapou!</h2>
+      <p id="overlayText"></p>
+      <button id="btnPlay" class="btn big">Jogar de novo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
